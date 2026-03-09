@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form id="studentForm">
+
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Date of Birth</label>
+        <input type="date" id="dob" required>
+
+        <label>Department</label>
+        <select id="department">
+            <option>CSE</option>
+            <option>IT</option>
+            <option>ECE</option>
+            <option>MECH</option>
+        </select>
+
+        <label>Phone</label>
+        <input type="tel" id="phone" required>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
